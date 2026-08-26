@@ -1,0 +1,1 @@
+perl -MHTTP::Tiny -e '$r=HTTP::Tiny->new->get("http://example.com"); open(F,">/root/example.out"); print F $r->{content}; close F'
